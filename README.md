@@ -2,6 +2,8 @@
 
 A Java console task journal with scheduled desktop notifications.
 
+> **Historical example · 2016.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -41,13 +43,3 @@ Choose `create`, then use `add`, `show`, `delete` or `exit`. Dates use
 This is an early desktop exercise. The `load` command uses a machine-specific
 path in `Main.java`, and saving on exit is commented out. Use `create` to try the
 current console flow; adapt persistence before relying on it to retain tasks.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>

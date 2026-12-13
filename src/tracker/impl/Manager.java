@@ -36,11 +36,9 @@ public class Manager implements IManager {
 
     @Override
     public void saveJournal(IJournal journal, String path) throws IOException {
-        try (ObjectOutputStream out = new ObjectOutputStream(new FileOutputStream("MyObject.txt"))) {
+        try (ObjectOutputStream out = new ObjectOutputStream(new FileOutputStream(path))) {
             out.writeObject(journal);
-            out.close();
         }
-        //throw new UnsupportedOperationException();
     }
 
     @Override
