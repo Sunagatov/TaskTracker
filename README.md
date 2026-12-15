@@ -12,6 +12,9 @@
     <a href="src/subscribers/PopupNotifier.java"><img alt="Swing" src="https://img.shields.io/badge/Swing-245CA6?style=flat-square"></a>
   </p>
   <p>
+    <a href="https://github.com/Sunagatov/TaskTracker/releases/latest"><img src="https://img.shields.io/github/v/release/Sunagatov/TaskTracker?style=flat-square&amp;logo=github&amp;label=Release" alt="Latest release"></a>
+  </p>
+  <p>
     <a href="https://buymeacoffee.com/lucky_1uck">
       <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
     </a>
@@ -19,6 +22,14 @@
 </div>
 
 > 🕰️ **2016 project.** The instructions use the original toolchain. Use an isolated local environment.
+
+<a name="release-files"></a>
+
+## 📦 Release downloads
+
+[Download the JAR](https://github.com/Sunagatov/TaskTracker/releases/download/v2026.12.15/TaskTracker-2026.12.15.jar) · [Release notes](https://github.com/Sunagatov/TaskTracker/releases/latest) · [SHA256SUMS](https://github.com/Sunagatov/TaskTracker/releases/download/v2026.12.15/SHA256SUMS)
+
+Run `java -jar TaskTracker-2026.12.15.jar` on Java 8 with a desktop session. The reminder timer now stops when the console exits. The `create`, `show` and `exit` sequence passed. The legacy load command expects a machine-specific path.
 
 ## 🗓️ Try a reminder
 
