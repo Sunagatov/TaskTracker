@@ -1,14 +1,30 @@
-# TaskTracker
+<div align="center">
+  <h1>TaskTracker</h1>
+  <p><strong>⏰ Schedule tasks in a Java console and get reminders on your desktop.</strong></p>
+  <p>
+    <a href="#run-locally">🚀 Run locally</a> ·
+    <a href="#code-map">🗂️ Code map</a> ·
+    <a href="#persistence">💾 Persistence</a> ·
+    <a href="https://github.com/Sunagatov/TaskTracker/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="src/Main.java"><img alt="Java" src="https://img.shields.io/badge/Java-B45309?style=flat-square"></a>
+    <a href="src/subscribers/PopupNotifier.java"><img alt="Swing" src="https://img.shields.io/badge/Swing-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A Java console task journal with scheduled desktop notifications.
+> 🕰️ **2016 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2016.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+## 🗓️ Try a reminder
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+After starting the console, choose `create`, then `add`. Give the task a short name such as *Stretch*, enter a start time a few minutes from now and set a later end time. Use `show` to check the entry and leave the console open.
+
+Follow [the console commands](src/Main.java) into [the journal](src/tracker/impl/Journal.java) and [the Swing notifier](src/subscribers/PopupNotifier.java). Start with a new journal because `load` uses a machine-specific path.
 
 ## What it does
 
