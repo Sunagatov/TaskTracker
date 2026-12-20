@@ -39,7 +39,7 @@ class Journal implements IJournal {
 
     private List<IJournalSubscriber> subscribers = new ArrayList<>();
 
-    private Timer timer = new Timer();
+    private Timer timer = new Timer(true);
     private TimerTask timerTask;
 
     /**
